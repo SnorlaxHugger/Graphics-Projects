@@ -4,8 +4,7 @@ Graphics work from two DigiPen classes, written in C++, OpenGL and GLSL. Both cl
 
 ## Real-time rendering (CSD2151, 2026)
 
-<!-- Screenshot of the 9-window demo goes here -->
-![The 9-window demo](docs/rendering-demo.png)
+![All 9 demos running at once](docs/rendering-demo.gif)
 
 My final project put all nine assignments from the class into one app with 9 live demo windows in a grid. Click a window to select it and the console prints what it shows and its controls. Double-click to open a full-size copy.
 
@@ -27,9 +26,6 @@ What's here:
 - [`real-time-rendering/main.cpp`](real-time-rendering/main.cpp) sets up the 9 demos, their scenes, render passes and controls. It's built on the course's `main.cpp`, so the header lists the instructor too
 
 ## Bounding volumes (CS350, 2026)
-
-<!-- Screenshot of the debug view goes here -->
-![Debug view with bounding volumes](docs/bounding-volumes.png)
 
 From CS350 (Advanced Computer Graphics II), which I took overseas at DigiPen in the US. The project loads a scene of up to 2 million triangles and builds bounding volumes around everything in it.
 
