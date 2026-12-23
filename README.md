@@ -27,6 +27,8 @@ What's here:
 
 ## Bounding volumes (CS350, 2026)
 
+![Debug views: triangles, bounding boxes, Ritter spheres and normals](docs/bounding-volumes.png)
+
 From CS350 (Advanced Computer Graphics II), which I took overseas at DigiPen in the US. The project loads a scene of up to 2 million triangles and builds bounding volumes around everything in it.
 
 - An axis-aligned bounding box for every triangle and for each object
